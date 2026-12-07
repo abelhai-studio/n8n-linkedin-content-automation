@@ -44,4 +44,4 @@ n8n Cloud · Claude API (Anthropic node, claude-sonnet-5) · Notion API · Teleg
 No credentials or personal IDs are included in this export.
 
 ---
-Author: Artem Galyeyev · [GitHub](https://github.com/automatept-ai-pt)
+Author: Artem Galyeyev · [GitHub](https://github.com/abelhai-studio)
